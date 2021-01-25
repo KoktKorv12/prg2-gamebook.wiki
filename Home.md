@@ -1,1 +1,1 @@
-Welcome to the prg2-gamebook wiki!
+Välkommen till min wiki!
