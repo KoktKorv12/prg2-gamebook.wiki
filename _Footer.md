@@ -1,0 +1,1 @@
+[Planering](https://github.com/KoktKorv12/prg2-gamebook.wiki.git)
