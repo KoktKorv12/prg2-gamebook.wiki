@@ -15,16 +15,16 @@ I bakgrunden kan du med fördel inkludera bilder som beskriver och förklarar pr
 
 Den teknik jag använt mig av är följande
 
-* OOP
+* OOP:
 Objektorienterad programmering, uppsättning av olika metoder som interegerar med varandra.
 
-* MVC
+* MVC:
 Model-view-controller, seperarar data (model) från presentationen (view).
 
-* Databas
+* Databas:
 MySQL databas som är länkad till programmet med hjälp av MySQL-connector, i databasen innehåller själva solo äventyret.
 
-* GUI
+* GUI:
 Sätt att underlätta interaktion med programmet.
 
 
