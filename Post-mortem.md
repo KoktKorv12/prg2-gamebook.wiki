@@ -25,7 +25,10 @@ Model-view-controller, seperarar data (model) från presentationen (view).
 MySQL databas som är länkad till programmet med hjälp av MySQL-connector, i databasen innehåller själva solo äventyret.
 
 * GUI:
-Sätt att underlätta interaktion med programmet.
+Underlättar interaktion med programmet.
+
+
+
 
 
 ## Positiva erfarenheter
